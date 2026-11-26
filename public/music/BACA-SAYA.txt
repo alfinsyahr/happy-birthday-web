@@ -1,0 +1,3 @@
+lagu.mp3 di folder ini hanyalah melodi contoh (placeholder).
+Ganti dengan lagu pilihanmu: simpan sebagai public/music/lagu.mp3
+(atau ubah nama file di src/config/content.ts -> music.src).
